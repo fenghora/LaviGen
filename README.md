@@ -1,3 +1,5 @@
+
+
 # LaviGen: Repurposing 3D Generative Model for Autoregressive Layout Generation
 
 <p align="center">
@@ -75,7 +77,7 @@ The checkpoint directories are expected to follow the Hugging Face Diffusers lay
 
 ### Stage 1: Autoregressive Layout Diffusion
 
-Train the adapted 3D layout diffusion model with identity-aware positional embeddings. Before launching, set the dataset and `base_model` paths in `config/train_layout.yaml`.
+Train the adapted 3D layout diffusion model with identity-aware positional embeddings. Before launching, set the dataset, `base_model`, and `pretrained_qwen_processor_name_or_path` paths in `config/train_layout.yaml`.
 
 ```bash
 python launch.py --config config/train_layout.yaml --train --gpu 0,1,2,3,4,5,6,7
